@@ -1,0 +1,22 @@
+# UI
+PyQt6>=6.5.0
+
+# Screen capture & desktop automation
+mss>=9.0.1
+Pillow>=10.0.0
+pyautogui>=0.9.54
+
+# OCR
+paddleocr>=2.7.0
+paddlepaddle>=3.0.0
+
+# Chinese address parsing (省 / 市 / 区 / 详细地址)
+cpca>=0.5.5
+
+# Windows window APIs
+pygetwindow>=0.0.9; platform_system == "Windows"
+pywin32>=306; platform_system == "Windows"
+
+# macOS window APIs
+pyobjc-framework-Quartz>=10.0; platform_system == "Darwin"
+pyobjc-framework-Cocoa>=10.0; platform_system == "Darwin"
